@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block css %}
+<style>
+  .container{
+    min-height: 86vh;
+    }
+</style>
+{% endblock css %}
+{% block body %}
+<div class="container">
+<h2 class="elegant my-3">{{blog.title}}</h2>
+<div class="my-3">
+    {{blog.content|safe}}
+</div>
+</div> 
+{% endblock body %}
